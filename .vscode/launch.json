@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Jelajah Riau (Android + env)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["--dart-define-from-file=env.json"]
+    },
+    {
+      "name": "Jelajah Riau (Web + env)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["-d", "chrome", "--dart-define-from-file=env.json"]
+    }
+  ]
+}
